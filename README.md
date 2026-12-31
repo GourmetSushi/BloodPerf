@@ -1,5 +1,7 @@
 # BloodPerf
 
+[![BloodPkg](https://bloodpkg.org/badge/gourmetsushi/bloodperf.svg)](https://bloodpkg.org/pkg/gourmetsushi/bloodperf/)
+
 Inspect and compare the assembly of unstripped Windows x64 Blood builds. Find which functions grew, then time your own command separately. Designed for the Windows assembly gap described in [Blood #2688](https://github.com/anomalyco/blood/issues/2688).
 
 [Download the Windows x64 ZIP](https://github.com/GourmetSushi/BloodPerf/releases/latest/download/BloodPerf-windows-x64.zip). Extract it and open a terminal there. The native Blood parser is unsigned. Use only trusted programs and tools. You need Python 3.11+ and LLVM with `llvm-objdump.exe` in `C:/Program Files/LLVM/bin` (or specify `--llvm PATH` for inspect/compare). No pip installs.
